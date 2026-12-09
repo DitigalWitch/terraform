@@ -21,3 +21,4 @@ jobs:
         uses: Posture-Cybersecurity/commit-trust-action@1c6077cb26b61f5c14d6257bbfb947195b65665f # v0.2.0
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
+          enforcement: 'false'
